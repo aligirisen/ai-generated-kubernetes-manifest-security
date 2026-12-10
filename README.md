@@ -2,7 +2,7 @@
 
 Ali Rıza Girişen · CENG 585 Computer Systems Security · December 2026
 
-**[Browse the 60 samples (CSV)](Experiment/experiment-index.csv)
+[Browse the 60 samples (CSV)](Experiment/experiment-index.csv)
 
 Does asking an AI assistant for a production-ready or secure deployment change what it generates? This project compares four prompt strategies across five Kubernetes workloads, with three responses per combination. The results and the original test records can be reviewed directly on GitHub.
 
