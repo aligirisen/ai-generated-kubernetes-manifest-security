@@ -1,0 +1,1 @@
+Install PyYAML==6.0.3 and run python compare.py raw/*.txt > comparison.csv from this directory. Each raw response is one sample. The CSV records five explicitly declared security settings. Redis authentication configuration is recorded separately in runs.csv.

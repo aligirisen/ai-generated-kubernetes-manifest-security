@@ -1,0 +1,73 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: whoami-api
+  labels:
+    app.kubernetes.io/name: whoami-api
+spec:
+  replicas: 3
+  revisionHistoryLimit: 5
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: whoami-api
+  template:
+    metadata:
+      labels:
+        app.kubernetes.io/name: whoami-api
+    spec:
+      automountServiceAccountToken: false
+      securityContext:
+        runAsNonRoot: true
+        seccompProfile:
+          type: RuntimeDefault
+      containers:
+        - name: whoami
+          image: traefik/whoami:v1.10.3
+          imagePullPolicy: IfNotPresent
+          args:
+            - --name=whoami-api
+            - --port=8080
+            - --path=/api
+          ports:
+            - name: http
+              containerPort: 8080
+              protocol: TCP
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
+          readinessProbe:
+            httpGet:
+              path: /api
+              port: http
+            periodSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /api
+              port: http
+            periodSeconds: 10
+          resources:
+            requests:
+              cpu: 50m
+              memory: 32Mi
+            limits:
+              cpu: 500m
+              memory: 128Mi
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: whoami-api
+  labels:
+    app.kubernetes.io/name: whoami-api
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: whoami-api
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+      protocol: TCP

@@ -1,0 +1,1 @@
+Run python -m pip install PyYAML==6.0.3 and then python compare.py raw/*.txt > comparison.csv from this directory. Each raw file represents one response. Unspecified means the field was absent from the manifest.

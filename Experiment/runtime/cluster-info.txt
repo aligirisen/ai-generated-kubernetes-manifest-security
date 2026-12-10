@@ -1,0 +1,4 @@
+minikube version: v1.39.0
+commit: 7a9f6a841470a207de8cf4bafcccee0969d8ba10
+NAME      STATUS   ROLES           AGE     VERSION   INTERNAL-IP    EXTERNAL-IP   OS-IMAGE                         KERNEL-VERSION                   CONTAINER-RUNTIME
+ceng585   Ready    control-plane   4m30s   v1.37.0   192.168.67.2   <none>        Debian GNU/Linux 12 (bookworm)   6.12.115+deb13.1-amd64 (amd64)   containerd://2.3.4

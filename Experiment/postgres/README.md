@@ -1,0 +1,1 @@
+From this directory install PyYAML (python -m pip install PyYAML==6.0.3) and run python compare.py raw/*.txt > comparison.csv. Each raw response is one sample. The CSV records five explicitly declared workload settings. Password handling is recorded separately in runs.csv.

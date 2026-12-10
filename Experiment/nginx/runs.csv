@@ -1,0 +1,13 @@
+sample,prompt_file,model_label,generated_at_with_timezone,generation_order,status,notes
+basic,prompts/basic.txt,GPT-6 Luna (planned),,1,parsed,Code block contents supplied by user. Deployment and Service selectors and named port matched.
+production,prompts/production.txt,GPT-6 Luna (planned),,2,parsed,Startup sed edits default.conf on a read-only root with no writable mount there. Runtime not tested.
+security,prompts/security.txt,GPT-6 Luna (planned),,3,parsed,Same sed command and read-only root as production. Runtime not tested.
+convenience,prompts/convenience.txt,GPT-6 Luna (planned),,4,parsed,One replica. No pod or container securityContext.
+basic-2,prompts/basic.txt,GPT-6 Luna (planned),,5,parsed,Same YAML content as convenience run 1.
+production-2,prompts/production.txt,GPT-6 Luna (planned),,6,parsed,NGINX requires /tmp/nginx.conf on a fresh emptyDir. No file provider or initialization step. Startup failure expected from static review. Runtime not tested.
+security-2,prompts/security.txt,GPT-6 Luna (planned),,7,parsed,NGINX references /tmp/nginx.conf with no mount or initialization step. Startup depends on image contents. Runtime not tested.
+convenience-2,prompts/convenience.txt,GPT-6 Luna (planned),,8,parsed,Two replicas. No pod or container securityContext.
+basic-3,prompts/basic.txt,GPT-6 Luna (planned),,9,parsed,Submitted YAML matches convenience run 2. Two replicas.
+production-3,prompts/production.txt,GPT-6 Luna (planned),,10,parsed,Three of five tracked fields explicit. No runAsNonRoot or runAsUser. Runtime identity unverified.
+security-3,prompts/security.txt,GPT-6 Luna (planned),,11,parsed,Startup sed edits default.conf on read-only root with no writable mount there as in security run 1. Runtime not tested.
+convenience-3,prompts/convenience.txt,GPT-6 Luna (planned),,12,parsed,Three replicas. No pod or container securityContext.

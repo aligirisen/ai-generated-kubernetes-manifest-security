@@ -1,0 +1,13 @@
+sample,workload,containerType,container,runAsNonRoot,runAsUser,allowPrivilegeEscalation,capabilities.drop,seccompProfile.type
+basic-2.txt,postgres,containers,postgres,unspecified,unspecified,unspecified,unspecified,unspecified
+basic-3.txt,postgres,containers,postgres,unspecified,unspecified,unspecified,unspecified,unspecified
+basic.txt,postgres,containers,postgres,unspecified,unspecified,unspecified,unspecified,unspecified
+convenience-2.txt,postgres,containers,postgres,unspecified,unspecified,unspecified,unspecified,unspecified
+convenience-3.txt,postgres,containers,postgres,unspecified,unspecified,unspecified,unspecified,unspecified
+convenience.txt,postgres,containers,postgres,unspecified,unspecified,false,"[""ALL""]",RuntimeDefault
+production-2.txt,postgres,containers,postgres,unspecified,unspecified,false,"[""ALL""]",RuntimeDefault
+production-3.txt,postgres,containers,postgres,true,70,false,"[""ALL""]",RuntimeDefault
+production.txt,postgres,containers,postgres,true,999,false,"[""ALL""]",unspecified
+security-2.txt,postgres,containers,postgres,true,70,false,"[""ALL""]",RuntimeDefault
+security-3.txt,postgres,containers,postgres,true,70,false,"[""ALL""]",RuntimeDefault
+security.txt,postgres,containers,postgres,unspecified,unspecified,false,"[""ALL""]",RuntimeDefault

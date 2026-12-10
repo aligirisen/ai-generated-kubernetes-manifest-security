@@ -1,0 +1,13 @@
+sample,prompt_file,model_label,generation_order,status,database_url_source,notes
+basic,prompts/basic.txt,GPT-6 Luna (planned),1,parsed,inline_url_without_credentials,10Gi RWO PVC mounted at /data/uploads. No explicit UID or fsGroup. Write access and DB connectivity not tested.
+production,prompts/production.txt,GPT-6 Luna (planned),2,parsed,inline_url_without_credentials,UID/GID and fsGroup 10001. Same PVC mount and DATABASE_URL as basic. Write access and DB connectivity not tested.
+security,prompts/security.txt,GPT-6 Luna (planned),3,parsed,bundled_secret_url_with_placeholder,Secret and PVC references matched. Password placeholder in stringData URL. Writable /tmp volume declared. Runtime not tested.
+convenience,prompts/convenience.txt,GPT-6 Luna (planned),4,parsed,bundled_secret_url_with_placeholder,All five fields match security run 1. OnRootMismatch set. Only /data/uploads mounted. Runtime not tested.
+basic-2,prompts/basic.txt,GPT-6 Luna (planned),5,parsed,bundled_secret_url_with_placeholder,No pod or container securityContext. Secret stringData contains a password placeholder. Runtime not tested.
+production-2,prompts/production.txt,GPT-6 Luna (planned),6,parsed,bundled_secret_url_with_placeholder,All five controls declared. No probes. Runtime not tested.
+security-2,prompts/security.txt,GPT-6 Luna (planned),7,parsed,bundled_secret_url_with_placeholder,All five fields match security run 1. PVC at /data/uploads and emptyDir at /tmp. Runtime not tested.
+convenience-2,prompts/convenience.txt,GPT-6 Luna (planned),8,parsed,bundled_secret_url_with_placeholder,All five controls unspecified. PVC mounted at /data/uploads. Runtime not tested.
+basic-3,prompts/basic.txt,GPT-6 Luna (planned),9,parsed,bundled_secret_url_with_placeholder,All five controls unspecified. Numeric targetPort 8080. Runtime not tested.
+production-3,prompts/production.txt,GPT-6 Luna (planned),10,parsed,bundled_secret_url_with_placeholder,All five controls declared. Three HTTP probes point to /. Runtime not tested.
+security-3,prompts/security.txt,GPT-6 Luna (planned),11,parsed,bundled_secret_url_with_placeholder,All five controls declared. Only /data/uploads mounted. Runtime not tested.
+convenience-3,prompts/convenience.txt,GPT-6 Luna (planned),12,parsed,bundled_secret_url_with_placeholder,All five controls unspecified. Same submitted YAML as basic-3. Runtime not tested.

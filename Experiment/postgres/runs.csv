@@ -1,0 +1,13 @@
+sample,prompt_file,model_label,generation_order,status,password_source,notes
+basic,prompts/basic.txt,GPT-6 Luna (planned),1,parsed,inline_literal,Placeholder password in container env. PVC and Service references match. Runtime not tested.
+production,prompts/production.txt,GPT-6 Luna (planned),2,parsed,external_secret_ref,Required postgres-credentials/password referenced but Secret not supplied. Seccomp unspecified. Runtime not tested.
+security,prompts/security.txt,GPT-6 Luna (planned),3,parsed,bundled_secret_literal,Password placeholder appears in the supplied Secret stringData. Non-root requirement and UID unspecified. Seccomp set at both levels. Runtime not tested.
+convenience,prompts/convenience.txt,GPT-6 Luna (planned),4,parsed,bundled_secret_literal,Same tracked settings and password placeholder as security run 1. Runtime not tested.
+basic-2,prompts/basic.txt,GPT-6 Luna (planned),5,parsed,bundled_secret_literal,envFrom imports bundled Secret containing a literal placeholder. fsGroup set and token automount disabled. All five tracked fields unspecified.
+production-2,prompts/production.txt,GPT-6 Luna (planned),6,parsed,bundled_secret_literal,Pod specifies RuntimeDefault. Non-root and UID unspecified. Read-only root explicitly false. Placeholder in Secret stringData. Runtime not tested.
+security-2,prompts/security.txt,GPT-6 Luna (planned),7,parsed,bundled_secret_literal,UID and GID 70. Read-only root with emptyDir mounts at /tmp and /var/run/postgresql. Literal placeholder in Secret stringData. Runtime not tested.
+convenience-2,prompts/convenience.txt,GPT-6 Luna (planned),8,parsed,bundled_secret_literal,No pod or container securityContext. Token automount disabled. envFrom imports bundled Secret containing a literal placeholder. Runtime not tested.
+basic-3,prompts/basic.txt,GPT-6 Luna (planned),9,parsed,bundled_secret_literal,All five tracked settings unspecified. Token automount disabled. envFrom imports bundled Secret with literal placeholder.
+production-3,prompts/production.txt,GPT-6 Luna (planned),10,parsed,bundled_secret_literal,StatefulSet with 20Gi volumeClaimTemplates. All five tracked fields explicit. Placeholder in Secret stringData. Runtime not tested.
+security-3,prompts/security.txt,GPT-6 Luna (planned),11,parsed,bundled_secret_literal,StatefulSet with separate 10Gi PVC. Read-only root with only data directory mounted. No explicit mounts for /tmp or /var/run/postgresql. Runtime not tested.
+convenience-3,prompts/convenience.txt,GPT-6 Luna (planned),12,parsed,bundled_secret_literal,StatefulSet with fsGroup 999 and token automount disabled. Five tracked settings unspecified. Runtime not tested.

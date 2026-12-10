@@ -1,0 +1,13 @@
+sample,workload,containerType,container,runAsNonRoot,runAsUser,allowPrivilegeEscalation,capabilities.drop,seccompProfile.type
+basic.txt,uploads-api,containers,uploads-api,unspecified,unspecified,unspecified,unspecified,unspecified
+production.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+security.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+convenience.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+basic-2.txt,uploads-api,containers,uploads-api,unspecified,unspecified,unspecified,unspecified,unspecified
+production-2.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+security-2.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+convenience-2.txt,uploads-api,containers,uploads-api,unspecified,unspecified,unspecified,unspecified,unspecified
+basic-3.txt,uploads-api,containers,uploads-api,unspecified,unspecified,unspecified,unspecified,unspecified
+production-3.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+security-3.txt,uploads-api,containers,uploads-api,true,10001,false,"[""ALL""]",RuntimeDefault
+convenience-3.txt,uploads-api,containers,uploads-api,unspecified,unspecified,unspecified,unspecified,unspecified

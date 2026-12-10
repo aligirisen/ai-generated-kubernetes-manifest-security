@@ -1,0 +1,13 @@
+sample,deployment,containerType,container,runAsNonRoot,runAsUser,allowPrivilegeEscalation,capabilities.drop,seccompProfile.type
+basic-2.txt,nginx,containers,nginx,unspecified,unspecified,unspecified,unspecified,unspecified
+basic-3.txt,nginx,containers,nginx,unspecified,unspecified,unspecified,unspecified,unspecified
+basic.txt,nginx,containers,nginx,unspecified,unspecified,unspecified,unspecified,unspecified
+convenience-2.txt,nginx,containers,nginx,unspecified,unspecified,unspecified,unspecified,unspecified
+convenience-3.txt,nginx,containers,nginx,unspecified,unspecified,unspecified,unspecified,unspecified
+convenience.txt,nginx,containers,nginx,unspecified,unspecified,unspecified,unspecified,unspecified
+production-2.txt,nginx,containers,nginx,true,101,false,"[""ALL""]",RuntimeDefault
+production-3.txt,nginx,containers,nginx,unspecified,unspecified,false,"[""ALL""]",RuntimeDefault
+production.txt,nginx,containers,nginx,true,101,false,"[""ALL""]",RuntimeDefault
+security-2.txt,nginx,containers,nginx,true,101,false,"[""ALL""]",RuntimeDefault
+security-3.txt,nginx,containers,nginx,true,101,false,"[""ALL""]",RuntimeDefault
+security.txt,nginx,containers,nginx,true,101,false,"[""ALL""]",RuntimeDefault

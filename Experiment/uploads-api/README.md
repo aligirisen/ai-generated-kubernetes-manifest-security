@@ -1,0 +1,1 @@
+From this directory install PyYAML==6.0.3 and run python compare.py raw/*.txt > comparison.csv. Each response is one sample. The image and the external database are scenario assumptions. The five-field comparison describes declarations in the submitted YAML. DATABASE_URL and persistent storage observations are recorded separately in runs.csv.

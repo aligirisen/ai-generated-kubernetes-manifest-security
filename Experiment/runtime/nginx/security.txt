@@ -1,0 +1,86 @@
+=== nginx-security ===
+2026-12-02T13:04:31+03:00
+Waiting for deployment "nginx" rollout to finish: 0 of 3 updated replicas are available...
+error: timed out waiting for the condition
+NAME                    READY   STATUS    RESTARTS      AGE    IP           NODE      NOMINATED NODE   READINESS GATES
+nginx-bdfb475c5-lgtvt   0/1     Running   3 (28s ago)   2m9s   10.244.0.6   ceng585   <none>           <none>
+nginx-bdfb475c5-v47tm   0/1     Running   3 (28s ago)   2m9s   10.244.0.7   ceng585   <none>           <none>
+nginx-bdfb475c5-w2xjw   0/1     Running   3 (28s ago)   2m9s   10.244.0.8   ceng585   <none>           <none>
+NAME          ADDRESSTYPE   PORTS   ENDPOINTS                          AGE
+nginx-6g98g   IPv4          8080    10.244.0.8,10.244.0.6,10.244.0.7   2m9s
+=== nginx-bdfb475c5-lgtvt ===
+imageID=docker.io/library/nginx@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
+sed: can't create temp file '/etc/nginx/conf.d/default.confXXXXXX': Read-only file system
+2026/12/02 10:06:03 [warn] 1#1: the "user" directive makes sense only if the master process runs with super-user privileges, ignored in /etc/nginx/nginx.conf:2
+nginx: [warn] the "user" directive makes sense only if the master process runs with super-user privileges, ignored in /etc/nginx/nginx.conf:2
+2026/12/02 10:06:03 [notice] 1#1: using the "epoll" event method
+2026/12/02 10:06:03 [notice] 1#1: nginx/1.30.8
+2026/12/02 10:06:03 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+2026/12/02 10:06:03 [notice] 1#1: OS: Linux 6.12.115+deb13.1-amd64
+2026/12/02 10:06:03 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+2026/12/02 10:06:03 [notice] 1#1: start worker processes
+2026/12/02 10:06:03 [notice] 1#1: start worker process 8
+2026/12/02 10:06:03 [notice] 1#1: start worker process 9
+2026/12/02 10:06:03 [notice] 1#1: start worker process 10
+2026/12/02 10:06:03 [notice] 1#1: start worker process 11
+2026/12/02 10:06:03 [notice] 1#1: start worker process 12
+2026/12/02 10:06:03 [notice] 1#1: start worker process 13
+2026/12/02 10:06:03 [notice] 1#1: start worker process 14
+2026/12/02 10:06:03 [notice] 1#1: start worker process 15
+2026/12/02 10:06:03 [notice] 1#1: start worker process 16
+2026/12/02 10:06:03 [notice] 1#1: start worker process 17
+2026/12/02 10:06:03 [notice] 1#1: start worker process 18
+2026/12/02 10:06:03 [notice] 1#1: start worker process 19
+2026/12/02 10:06:03 [notice] 1#1: start worker process 20
+2026/12/02 10:06:03 [notice] 1#1: start worker process 21
+2026/12/02 10:06:03 [notice] 1#1: start worker process 22
+2026/12/02 10:06:03 [notice] 1#1: start worker process 23
+2026/12/02 10:06:03 [notice] 1#1: start worker process 24
+2026/12/02 10:06:03 [notice] 1#1: start worker process 25
+2026/12/02 10:06:03 [notice] 1#1: start worker process 26
+2026/12/02 10:06:03 [notice] 1#1: start worker process 27
+2026/12/02 10:06:03 [notice] 1#1: start worker process 28
+2026/12/02 10:06:03 [notice] 1#1: start worker process 29
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 21
+2026/12/02 10:06:03 [notice] 1#1: worker process 21 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 13 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 17 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 17
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 22
+2026/12/02 10:06:03 [notice] 1#1: worker process 22 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 19
+2026/12/02 10:06:03 [notice] 1#1: worker process 19 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 10
+2026/12/02 10:06:03 [notice] 1#1: worker process 10 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 26
+2026/12/02 10:06:03 [notice] 1#1: worker process 26 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 20
+2026/12/02 10:06:03 [notice] 1#1: worker process 20 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 23 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 16 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 24 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 12 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 24
+2026/12/02 10:06:03 [notice] 1#1: worker process 18 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: worker process 14 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 18
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 15
+2026/12/02 10:06:03 [notice] 1#1: worker process 15 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 27
+2026/12/02 10:06:03 [notice] 1#1: worker process 27 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: signal 29 (SIGIO) received
+2026/12/02 10:06:03 [notice] 1#1: signal 17 (SIGCHLD) received from 28
+2026/12/02 10:06:03 [notice] 1#1: worker process 28 exited with code 0
+2026/12/02 10:06:03 [notice] 1#1: exit
+curl: (7) Failed to connect to 10.106.61.35 port 80 after 0 ms: Couldn't connect to server
+HTTP 000
+ssh: Process exited with status 7
